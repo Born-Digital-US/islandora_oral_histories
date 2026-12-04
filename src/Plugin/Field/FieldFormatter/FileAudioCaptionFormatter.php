@@ -30,7 +30,7 @@ class FileAudioCaptionFormatter extends FileAudioFormatter {
   /**
    * {@inheritdoc}
    */
-  public function viewElements(FieldItemListInterface $items, $langcode) {
+  public function viewElements(FieldItemListInterface $items, $langcode): array {
     $elements = [];
     $utils = \Drupal::service('islandora.utils');
 
