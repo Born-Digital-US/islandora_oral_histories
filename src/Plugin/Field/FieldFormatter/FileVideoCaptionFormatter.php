@@ -30,7 +30,7 @@ class FileVideoCaptionFormatter extends FileVideoFormatter {
   /**
    * {@inheritdoc}
    */
-  public function viewElements(FieldItemListInterface $items, $langcode) {
+  public function viewElements(FieldItemListInterface $items, $langcode): array {
     $elements = [];
     $utils = \Drupal::service('islandora.utils');
 
