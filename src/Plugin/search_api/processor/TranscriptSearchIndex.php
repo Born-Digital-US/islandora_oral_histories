@@ -132,8 +132,7 @@ class TranscriptSearchIndex extends ProcessorPluginBase {
       //  00:00:04.600 --> 00:00:06.850
       //  Hi everyone. My name's Becca Baader and I'm
       //
-      $lines = explode('
-', $file_contents);
+      $lines = preg_split('/\r\n|\r|\n/', $file_contents);
       $transcript_lines = [];
       $skipnext = FALSE;
       foreach ($lines as $line) {
