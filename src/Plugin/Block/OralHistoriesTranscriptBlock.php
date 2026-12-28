@@ -223,7 +223,7 @@ class OralHistoriesTranscriptBlock extends BlockBase implements ContainerFactory
       //
       $start = $end = -1;
       $speaker = '';
-      $lines = explode("\n", $file_contents);
+      $lines = preg_split('/\r\n|\r|\n/', $file_contents);
       $transcript_lines = [];
       $skipnext = FALSE;
       foreach ($lines as $line) {
